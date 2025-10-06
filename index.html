@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webcam with Filters</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div id="webcam-container">
+      <video id="webcam" autoplay playsinline></video>
+
+      <div id="toolbar">
+        <button class="filter-button active" id="none">None</button>
+        <button class="filter-button" id="grayscale">Gray</button>
+        <button class="filter-button" id="sepia">Sepia</button>
+        <button id="take">Gravar</button>
+        <button class="filter-button" id="invert">Invert</button>
+        <button class="filter-button" id="blur">Blur</button>
+        <button id="download">Baixar</button>
+        <select id="type">
+          <option value="recording" selected>Gravação</option>
+          <option value="capture">Captura</option>
+        </select>
+        <img id="sticker"
+          src="https://static.vecteezy.com/system/resources/thumbnails/045/316/150/small_2x/sticker-of-a-quirky-hand-drawn-cartoon-pink-hearts-png.png"
+          width="48"
+          height="48"
+        />
+      </div>
+    </div>
+    <canvas id="image" style="visibility: hidden"></canvas>
+  </body>
+</html>

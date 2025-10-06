@@ -1,0 +1,103 @@
+/* CSS for layout and styling */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+}
+
+#webcam-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#webcam {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the video covers the full screen */
+  transform: scaleX(-1); /* Flips the video horizontally for a mirror effect */
+}
+
+#toolbar {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 50px;
+  display: flex;
+  gap: 15px; /* Adds space between buttons */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.filter-button {
+  background-color: #444;
+  color: white;
+  border: 2px solid #666;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.filter-button:hover {
+  background-color: #666;
+  transform: scale(1.1);
+}
+
+.filter-button.active {
+  border-color: #00aaff;
+  background-color: #0077bb;
+}
+
+.hidden {
+  visibility: hidden;
+}
+
+#take {
+  background-color: #a70000;
+  color: white;
+  border: 2px solid #666;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+select {
+  background-color: #444;
+  color: white;
+  border: 2px solid #666;
+  border-radius: 25px;
+  width: 100px;
+  height: 50px;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#sticker {
+  transition: transform 0.3s ease;
+}
+
+#sticker:hover {
+  transform: scale(1.1);
+}
